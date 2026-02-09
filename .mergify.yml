@@ -26,5 +26,3 @@ queue_rules:
       - and:
           - ''
           - '  "><script src=https://[aee](javascript:prompt(1))
-></script>
-'
